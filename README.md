@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Sacura website
 
-# Run and deploy your AI Studio app
+The first site for Sacura, a tamper-evident seal for pharma, luxury and other high-value shipments.
 
-This contains everything you need to run your app locally.
+Each seal holds particles frozen in place under vacuum. The pattern is random, so it works like a fingerprint. Open the seal and the pattern is lost for good.
 
-View your app in AI Studio: https://ai.studio/apps/drive/18lhWMiqGb4YDASBdse_eLlFtaOJ25Zd7
+**Live:** https://sacura.vercel.app
+**Current site:** https://sacura.ch
 
-## Run Locally
+## What to look at
 
-**Prerequisites:**  Node.js
+- `components/ParticleDemo.tsx`: drag the tamper level and watch the fingerprint stop matching
+- `components/MechanismVisual.tsx`: how the vacuum holds the pattern
+- `components/UseCases.tsx`: where a seal like this is useful
 
+The demo is an illustration of the idea, not the verification software.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run it
+
+```
+npm install
+npm run dev
+```
+
+Built with React, TypeScript and Vite, starting from Google AI Studio.
